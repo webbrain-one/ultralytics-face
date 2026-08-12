@@ -1,3 +1,5 @@
+
+
 # WIDER-FACE Face Detector Based On YOLOV8
 
 BiliBili-Video:[深度学习改进实验必看！基于YOLOV8的WIDER-FACE改进(轻量化+提点)实验思路讲解](https://www.bilibili.com/video/BV1QJ4m1H7DJ/)
@@ -12,6 +14,8 @@ BiliBili-Video:[深度学习改进实验必看！基于YOLOV8的WIDER-FACE改进
 ### DataSet Downloads Link
 
 [BaiDu Cloud](https://pan.baidu.com/s/1VOR_vAtGpyKECt9u_m16Sw?pwd=hw9w)
+
+**Note:** After downloading, use `python data/train2yolo.py` to convert the dataset to YOLO format before training.
 
 ### Contrast Experiment
 
